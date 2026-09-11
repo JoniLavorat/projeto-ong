@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ONG Conectar para Transformar</title>
+  <link rel="stylesheet" href="./projeto.css">
+</head>
+<body>
+
+  <!-- =========================
+         HEADER / NAVBAR
+    ========================== -->
+  <header id="header">
+    <div class="container header-content">
+      <a href="#hero" class="logo">
+        <img src="./assets/hero.png" alt="Logo da ONG Conectar para Transformar">
+        <div class="logo-text">
+          <h1>Conectar</h1>
+          <span>Educação • Cidadania</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-menu">
+        <ul>
+          <li class="has-submenu">
+            <a href="#sobre">Sobre</a>
+            <ul class="submenu">
+              <li><a href="#sobre">Quem Somos</a></li>
+              <li><a href="#missao">Nossa Missão</a></li>
+            </ul>
+          </li>
+          <li><a href="#impacto">Impacto</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================
+           HERO
+      ========================== -->
+    <section id="hero">
+      <img id="hero-image" src="./assets/hero.png" alt="Inclusão digital e comunitária">
+      <div class="hero-overlay"></div>
+      
+      <div class="container hero-content">
+        <h2>Conectar Pessoas. Transformar Realidades.</h2>
+        <p>Promovendo inclusão digital e oportunidades para comunidades em situação de vulnerabilidade.</p>
+        <a href="#contato" class="btn-primary" id="participate-trigger">Quero Participar</a>
+      </div>
+    </section>
+
+    <!-- =========================
+           SOBRE
+      ========================== -->
+    <section id="sobre" class="card-section">
+      <div class="container card-container">
+        <h2>Quem Somos</h2>
+        <p>Somos uma organização dedicada ao fortalecimento da cidadania por meio da inclusão digital, formação tecnológica e acesso a oportunidades.</p>
+        <img src="./assets/mission.jpeg" alt="Atividades e oficinas da ONG">
+      </div>
+    </section>
+
+    <!-- =========================
+           IMPACTO
+      ========================== -->
+    <section id="impacto">
+      <div class="container">
+        <h2>Nosso Impacto</h2>
+        <div class="impact-grid">
+          <article>
+            <span class="badge badge-success">Ativo</span>
+            <h3>+1.500</h3>
+            <p>Pessoas Capacitadas</p>
+          </article>
+          <article>
+            <span class="badge badge-info">Em expansão</span>
+            <h3>+85</h3>
+            <p>Projetos Comunitários</p>
+          </article>
+          <article>
+            <span class="badge badge-warning">Parceria</span>
+            <h3>+30</h3>
+            <p>Parcerias Sociais</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+           MISSÃO
+      ========================== -->
+    <section id="missao" class="card-section">
+      <div class="container card-container">
+        <h2>Nossa Missão</h2>
+        <p>Reduzir desigualdades por meio da educação, da tecnologia e da criação de oportunidades concretas de desenvolvimento social.</p>
+        <img src="./assets/about.jpg" alt="Comunidade unida pela tecnologia">
+      </div>
+    </section>
+
+    <!-- =========================
+           CONTATO
+      ========================== -->
+    <section id="contato">
+      <div class="container">
+        <h2>Faça Parte da Transformação</h2>
+        <p>Seu apoio pode levar inclusão digital para mais pessoas.</p>
+        <div class="alert alert-info" role="status">
+          <strong>Inscrições abertas:</strong> participe das próximas ações de inclusão digital.
+        </div>
+        
+        <div class="contact-card">
+          <p>📧 contato@conectartransformar.org</p>
+          <p>📞 +55 (11) 99999-9999</p>
+          <p>📍 Carapicuíba • SP</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" required>
+            <small class="field-message" aria-live="polite"></small>
+          </div>
+          <div class="form-field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+            <small class="field-message" aria-live="polite"></small>
+          </div>
+          <div class="form-field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <small class="field-message" aria-live="polite"></small>
+          </div>
+          <button class="btn-primary" type="submit">Enviar mensagem</button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="feedback-toast" role="status" aria-live="polite">
+    Mensagem recebida. Entraremos em contacto em breve.
+  </div>
+
+  <dialog class="participation-modal" id="participation-modal" aria-labelledby="modal-title">
+    <button class="modal-close" type="button" aria-label="Fechar janela">&times;</button>
+    <h2 id="modal-title">Participe da transformação</h2>
+    <p>Preencha o formulário de contacto para receber informações sobre as próximas ações.</p>
+    <a class="btn-primary" href="#contato" id="modal-contact-link">Ir para o formulário</a>
+  </dialog>
+
+  <!-- =========================
+         FOOTER
+    ========================== -->
+  <footer>
+    <p>&copy; 2026 Conectar para Transformar. Todos os direitos reservados. 
+      Desenvolvido por <a href="https://www.linkedin.com/in/walter-lavorat/" target="_blank">Walter Lavorat</a></p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
