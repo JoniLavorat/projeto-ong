@@ -1,82 +1,64 @@
 # Conectar para Transformar
 
-Site institucional de uma ONG voltada para inclusão digital, educação e oportunidades para comunidades em vulnerabilidade.
+Site institucional de uma ONG voltada para inclusão digital, educação e oportunidades para comunidades.
 
-## Visão Geral
-
-Este projeto é uma landing page responsiva desenvolvida em HTML, CSS e JavaScript, com foco em:
-
-- apresentar a missão e a proposta da organização;
-- destacar o impacto social e os números de alcance;
-- divulgar oportunidades de participação;
-- captar contatos por meio de formulário de contato;
-- oferecer uma navegação moderna e amigável em diferentes telas.
-
-## Tecnologias Utilizadas
-
-- HTML5
-- CSS3
-- JavaScript
-- Arquivos estáticos em `assets/`
-
-## Estrutura do Projeto
+## Estrutura por tecnologia
 
 ```text
-projeto-ong/
+.
+├── html/
+│   └── index.html
+├── css/
+│   └── style.css
+├── javascript/
+│   └── script.js
 ├── assets/
 │   ├── about.jpg
 │   ├── hero.png
 │   └── mission.jpeg
-├── projeto.html
-├── projeto.css
-├── script.js
-├── README.md
-└── .git/
+└── README.md
 ```
+
+## Visão geral
+
+Landing page responsiva construída com HTML, CSS e JavaScript. O projeto apresenta a missão da organização, destaca o impacto social, divulga oportunidades de participação e oferece um formulário de contacto.
 
 ## Funcionalidades
 
-- Header fixo com navegação e menu mobile;
-- Hero section com imagem de fundo e call-to-action;
-- Seções de apresentação, missão e impacto;
-- Modal de participação para incentivar a ação;
-- Formulário de contato com validação em JavaScript;
-- Toast de confirmação após envio do formulário;
-- Efeito de parallax suave no hero ao rolar a página.
+- navegação principal com menu adaptável;
+- seção principal com chamada para ação;
+- apresentação da missão e de indicadores de impacto;
+- modal de participação;
+- formulário de contacto com validação;
+- mensagens de feedback;
+- imagens locais em `assets/`.
 
-## Como Executar
+## Tecnologias
 
-### Opção 1: abrir diretamente no navegador
+- **HTML5:** estrutura semântica;
+- **CSS3:** layout, responsividade e identidade visual;
+- **JavaScript:** navegação, modal, validação e feedback;
+- **Python:** servidor HTTP local opcional para desenvolvimento.
 
-1. Acesse o arquivo `projeto.html` no navegador.
-2. O site será carregado normalmente, pois o projeto é estático.
+## Como executar
 
-### Opção 2: usar um servidor local
+Abra `html/index.html` diretamente no navegador.
 
-No terminal, na pasta do projeto, execute:
+Ou, a partir da raiz do repositório, inicie um servidor local:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Em seguida, abra no navegador:
+Acesse `http://localhost:8000/html/`.
 
-```text
-http://localhost:8000/projeto.html
-```
+## Organização do código
 
-## Personalização
-
-Você pode ajustar facilmente:
-
-- textos e mensagens da ONG em `projeto.html`;
-- paleta de cores e layout em `projeto.css`;
-- comportamentos interativos em `script.js`.
-
-## Objetivo do Projeto
-
-Demonstrar uma organização social com identidade forte, foco em impacto comunitário e presença digital moderna, reforçando a ideia de inclusão, transformação e cidadania.
+- `html/index.html` — conteúdo e marcação;
+- `css/style.css` — estilos;
+- `javascript/script.js` — comportamentos interativos;
+- `assets/` — imagens utilizadas na página.
 
 ## Autor
 
-Projeto desenvolvido por Walter Lavorat.
+Projeto desenvolvido por **Walter Lavorat** — [@JoniLavorat](https://github.com/JoniLavorat)
